@@ -2,7 +2,7 @@
 CarePulse AI is an end-to-end system built with Python, ML/NLP, OCR, FastAPI, and the MERN stack that turns raw medical documents into actionable insights and personalized insurance guidance.
 
 - Automated Medical Data Extraction (OCR + NLP): Extracts test names, values, and clinical parameters from lab reports using OCR and NLP pipelines with ~94% extraction accuracy, converting unstructured documents into structured medical data.
-- Disease Risk Prediction Engine (ML Models): Analyzes extracted health metrics to generate multi-condition risk scores with ~92% prediction accuracy, enabling precise and reliable health profiling.
+- Disease Risk Prediction Engine (ML Models): Analyzes extracted health metrics to generate multi-condition risk scores with ~87% prediction accuracy, enabling precise and reliable health profiling.
 - Personalized Insurance Recommendation: Maps predicted health risks to suitable insurance plans using a rule-based + ML-driven recommendation engine, providing tailored policy suggestions aligned to the user’s health profile.
 
 ## Features
